@@ -321,3 +321,33 @@ define('_MD_AM_TWOFACTORMODE', 'Autenticazione a due fattori');
 define('_MD_AM_TWOFACTORMODEDSC', 'Disattivato mette in pausa ogni verifica del secondo fattore mantenendo l\'iscrizione di ciascun membro. Facoltativo consente ai membri di iscrivere un\'app di autenticazione o codici via e-mail, e verifica i membri già iscritti.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Disattivato (in pausa)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Facoltativo');
+
+// ---- scaffolded for [italian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editor');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Pulsanti della barra degli strumenti di SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Pulsanti mostrati nella barra degli strumenti di SCEditor. Mantengono l\'ordine e il raggruppamento standard; deseleziona un pulsante per nasconderlo. Il pulsante mp3 compare solo quando l\'estensione mp3 è attiva nel config.php del textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Plugin di SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Plugin facoltativi di SCEditor da caricare: autosave (ripristina il testo non inviato), autoyoutube (trasforma in video i link YouTube incollati), plaintext (incolla come testo semplice), undo (cronologia annulla/ripeti).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Abilitare le emoticon in SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Mostra il pulsante delle emoticon e trasforma i codici degli smiley in immagini durante la digitazione. Gli smiley provengono da Sistema > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Consentire il ridimensionamento di SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Permette agli utenti di trascinare il bordo inferiore per ridimensionare l\'editor.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Far crescere SCEditor con il contenuto?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Aumenta automaticamente l\'altezza dell\'editor man mano che il testo cresce.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Abilitare il controllo ortografico in SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Usa il correttore ortografico del browser durante la digitazione.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Larghezza di SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Larghezza predefinita, ad esempio 100% o 600px. Un modulo che imposta una propria larghezza la mantiene.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Altezza di SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Altezza predefinita, ad esempio 400px. Un modulo che imposta una propria altezza la mantiene.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Categoria delle immagini trascinate in SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID della categoria di immagini che riceve le immagini trascinate o incollate nell\'editor (vedi Sistema > Immagini). 0 disattiva la funzione. Solo gli utenti connessi che possono caricare in quella categoria possono trascinare immagini.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Predefinito del sito —');

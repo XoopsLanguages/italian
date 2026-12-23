@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'Ricordami');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Altezza Blocco (righe)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Il blocco 'Contenuti in Attesa' è deprecato a partire da XOOPS 2.5.11, si prega di utilizzare il modulo Waiting");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Lingua');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Visualizzazione della lingua');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Griglia di bandiere');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Bandiere e nomi nativi');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Solo nomi nativi');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Menu a discesa');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Colonne (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Larghezza delle bandiere in pixel (16–48)');

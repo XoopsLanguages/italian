@@ -48,3 +48,8 @@ define('_BANNERS_NO_FLASH', '>Siamo spiacenti, i file Flash (.swf) non sono più
 //2.7.1 backfilled translations
 define('_BANNERS_LOGIN_OK', 'OK');
 define('_BANNERS_LOGGEDOUT', 'Disconnesso dal pannello pubblicitario');
+
+// ---- scaffolded for [italian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Uscire dall\'area clienti dei banner?');
+define('_BANNERS_LOGGED_OUT', 'Sei uscito dall\'area clienti dei banner.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Inviare le statistiche del banner %d all\'indirizzo e-mail del tuo account?');

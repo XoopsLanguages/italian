@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Link');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elementi');
+
+// ---- scaffolded for [italian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Nessun avviso di sicurezza pubblicato riguarda una versione installata (controllato con Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Controllo degli avvisi non disponibile.');

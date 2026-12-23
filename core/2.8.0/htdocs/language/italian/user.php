@@ -143,3 +143,21 @@ define('_US_MSNM', 'MSNM');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Sei sicuro di voler uscire?');
 
+
+// ---- scaffolded for [italian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'La password contiene un carattere che non può essere utilizzato.');
+define('_US_PWDTOOLONG', 'La password supera la lunghezza massima.');
+define('_US_FORGETDEVICES', 'Dimentica i dispositivi memorizzati');
+define('_US_FORGETDEVICES_CONFIRM', 'Impedire a tutti i dispositivi che ricordano questo account di accedere automaticamente? Ognuno chiederà la tua password la prossima volta. Le sessioni già aperte su altri dispositivi restano aperte fino alla loro scadenza; cambia la password per terminare anche quelle.');
+define('_US_FORGETDEVICES_DONE', 'I tuoi dispositivi memorizzati sono stati dimenticati. Ognuno chiederà la tua password la prossima volta.');
+define('_US_FORGETDEVICES_FAILED', 'Non è stato possibile dimenticare i tuoi dispositivi memorizzati. Riprova più tardi.');
+define('_US_REMEMBER_NOT_CLEARED', 'Non è stato possibile cancellare sul server un accesso memorizzato su questo dispositivo. Il proprietario può interromperlo con «Dimentica i dispositivi memorizzati» nelle impostazioni del suo account.');
+define('_US_LOGOUT_UNCONFIRMED', 'Questo dispositivo è disconnesso, ma il sito non ha potuto confermare che l\'accesso memorizzato sia stato annullato. Se pensi che il cookie sia stato copiato, usa «Dimentica i dispositivi memorizzati» o cambia la password.');
+define('_US_REMEMBER_NOT_SAVED', 'Hai effettuato l\'accesso, ma non è stato possibile memorizzare questo dispositivo. La prossima volta ti verrà chiesta la password.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmaster');
+define('_US_GROUP_USERS', 'Utenti registrati');
+define('_US_GROUP_ANONYMOUS', 'Utenti anonimi');
+define('_US_LANGUAGE', 'Lingua');
+define('_US_LANGUAGE_DESC', 'Seleziona la lingua usata per il tuo account.');

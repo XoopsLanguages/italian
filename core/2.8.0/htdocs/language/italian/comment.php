@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Commenti disabilitati');
 define('_CM_USER', 'Nome');
 define('_CM_EMAIL', 'Indirizzo email');
 define('_CM_URL', 'Sito internet');
+
+// ---- scaffolded for [italian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Impossibile salvare il commento.');
