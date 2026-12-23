@@ -140,7 +140,7 @@ define('ERR_READ_MAINFILE', 'Impossibile aprire %s per la lettura');
 define('ERR_INVALID_DBCHARSET', "Il set di caratteri '%s' non è supportato.");
 define('ERR_INVALID_DBCOLLATION', "La collation '%s' non è supportata.");
 define('ERR_CHARSET_NOT_SET', 'Il set di caratteri predefinito non è impostato per il database XOOPS.');
-define('_INSTALL_CHARSET', 'ISO-8859-1');
+define('_INSTALL_CHARSET', 'UTF-8');
 define('SUPPORT', 'Supporto');
 define('LOGIN', 'Autenticazione');
 define('LOGIN_TITLE', 'Autenticazione');
