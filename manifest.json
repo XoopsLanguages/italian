@@ -50,8 +50,8 @@
     },
     "2.7.0": {
       "lifecycle": "active",
-      "coverage": 99.7,
-      "provided": 3090,
+      "coverage": 98.3,
+      "provided": 3044,
       "required": 3098,
       "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/italian/releases/download/latest/italian-core-2.7.0.zip",
@@ -60,8 +60,8 @@
     },
     "2.7.1": {
       "lifecycle": "active",
-      "coverage": 99.7,
-      "provided": 3090,
+      "coverage": 98.5,
+      "provided": 3052,
       "required": 3098,
       "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/italian/releases/download/latest/italian-core-2.7.1.zip",
@@ -70,9 +70,9 @@
     },
     "2.7.3": {
       "lifecycle": "active",
-      "coverage": 0.0,
-      "provided": 0,
-      "required": 0,
+      "coverage": 96.8,
+      "provided": 2998,
+      "required": 3098,
       "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/italian/releases/download/latest/italian-core-2.7.3.zip",
       "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/italian/master/manifest.json",
@@ -80,9 +80,9 @@
     },
     "2.7.4": {
       "lifecycle": "active",
-      "coverage": 0.0,
-      "provided": 0,
-      "required": 0,
+      "coverage": 96.8,
+      "provided": 2998,
+      "required": 3098,
       "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/italian/releases/download/latest/italian-core-2.7.4.zip",
       "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/italian/master/manifest.json",
@@ -113,5 +113,27 @@
     }
   },
   "modules": {},
-  "themes": {}
+  "themes": {},
+  "libraries": {
+    "moduletools": {
+      "1.12.0": {
+        "source": {
+          "package": "xoops/moduletools",
+          "version": "1.12.0",
+          "tag": "v1.12.0",
+          "commit": "b675b7e"
+        },
+        "updated": "2026-12-23",
+        "pinned_tag": "libraries-2026-12-23",
+        "pinned_download": "https://github.com/XoopsLanguages/italian/releases/download/libraries-2026-12-23/italian-moduletools-1.12.0.zip"
+      }
+    },
+    "xmf": {
+      "1.6.0": {
+        "updated": "2026-12-23",
+        "pinned_tag": "libraries-2026-12-23",
+        "pinned_download": "https://github.com/XoopsLanguages/italian/releases/download/libraries-2026-12-23/italian-xmf-1.6.0.zip"
+      }
+    }
+  }
 }
