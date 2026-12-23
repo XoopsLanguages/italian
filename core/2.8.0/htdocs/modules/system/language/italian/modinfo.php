@@ -91,4 +91,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Abilita il sistema di gestione dei menu 
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Abilita amministrazione delle lingue');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Gestisci il registro delle impostazioni internazionali, i pacchetti lingua, i controlli di integrità e le sostituzioni delle traduzioni del sito.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Avvia nella lingua del browser');
 define('_MI_SYSTEM_BNAME14', 'Selettore lingua');
