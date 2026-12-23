@@ -234,7 +234,7 @@ define('_SHORTDATESTRING', 'j/n/Y');
  */
 
 // %%%%%        LANGUAGE SPECIFIC SETTINGS   %%%%%
-define('_CHARSET', 'ISO-8859-1');
+define('_CHARSET', 'UTF-8');
 define('_LANGCODE', 'it');
 // change 0 to 1 if this language is a multi-bytes language
 define('XOOPS_USE_MULTIBYTES', '0');
